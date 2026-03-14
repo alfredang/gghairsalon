@@ -11,7 +11,7 @@ export default async function handler(req, res) {
         Authorization: `Bearer ${process.env.RETELL_API_KEY}`,
       },
       body: JSON.stringify({
-        agent_id: process.env.RETELL_AGENT_ID || "agent_769bb8b9a8054df5d02e7e5d33",
+        agent_id: (process.env.RETELL_AGENT_ID || "agent_769bb8b9a8054df5d02e7e5d33").trim(),
       }),
     });
 
